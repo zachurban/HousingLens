@@ -1,0 +1,49 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# Database
+sqlalchemy==2.0.36
+alembic==1.14.1
+psycopg2-binary==2.9.10
+asyncpg==0.30.0
+
+# Queue / async
+redis==5.2.1
+celery==5.4.0
+
+# Analytics
+pandas==2.2.3
+numpy==2.2.1
+scipy==1.15.0
+
+# HTTP client
+httpx==0.28.1
+aiohttp==3.11.11
+
+# Privacy / text processing
+presidio-analyzer==2.2.355
+presidio-anonymizer==2.2.355
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.0
+pytest-cov==6.0.0
+httpx==0.28.1
+factory-boy==3.3.1
+
+# Dev tools
+black==24.10.0
+ruff==0.8.6
+mypy==1.14.1
+
+# Misc
+python-dotenv==1.0.1
+structlog==24.4.0
+tenacity==9.0.0
